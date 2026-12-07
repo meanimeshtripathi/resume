@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Animesh Pati Tripathi | Quality Assurance Engineer</title>
-  <meta name="description" content="One-page resume website for Animesh Pati Tripathi, Quality Assurance Engineer." />
+  <meta name="description" content="Animesh Pati Tripathi, QA Engineer with 5+ years in manual software testing, including regulatory compliance SaaS and AI Agent functional testing." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Libre+Baskerville:wght@700&display=swap" rel="stylesheet">
@@ -89,15 +89,13 @@
     h1 { font-family: var(--font-display); font-size: var(--text-2xl); line-height: 1.02; letter-spacing: -0.02em; max-width: 10ch; }
     .headline { margin-top: 1rem; color: var(--color-text-muted); font-size: var(--text-lg); max-width: 40ch; }
     .contact-grid { margin-top: 1.5rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85rem; }
-    .contact-item, .metric, .card { background: var(--color-surface); border: 1px solid var(--color-line); border-radius: 18px; }
+    .contact-item, .card { background: var(--color-surface); border: 1px solid var(--color-line); border-radius: 18px; }
     .contact-item { padding: 1rem 1rem; min-height: 92px; min-width: 0; overflow-wrap: anywhere; word-break: break-word; }
     .label { display: block; font-size: var(--text-xs); color: var(--color-text-faint); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.35rem; }
     .contact-value { color: var(--color-text-muted); min-width: 0; overflow-wrap: anywhere; word-break: break-word; }
-    .summary-card, .metrics, .section-card, .skill-card, .edu-card, .lang-card { padding: 1.2rem; }
-    .summary-card p, .section-card p, .skill-line, li, .contact-value, .edu-card p, .lang-card p { color: var(--color-text-muted); }
-    .metrics { display: grid; gap: 1rem; }
-    .metric { padding: 0.95rem 1rem; }
-    .metric strong { display: block; font-size: 1.15rem; color: var(--color-text); margin-bottom: 0.2rem; }
+    .section-card, .skill-card, .edu-card, .lang-card { padding: 1.2rem; }
+    .section-card p, .skill-line, li, .contact-value, .edu-card p, .lang-card p { color: var(--color-text-muted); }
+    .section-card p + p { margin-top: 0.75rem; }
     .qa-visual {
       position: relative; overflow: hidden; padding: 1rem;
       background: linear-gradient(180deg, rgba(127,184,255,0.06), rgba(159,225,210,0.03));
@@ -141,7 +139,7 @@
     @media (max-width: 560px) {
       .container { width: min(calc(100% - 1rem), var(--content)); }
       .hero { padding-top: 4rem; }
-      .hero-main, .hero-side, .summary-card, .metrics, .section-card, .skill-card, .edu-card, .lang-card, .role-card { padding: 1rem; }
+      .hero-main, .hero-side, .section-card, .skill-card, .edu-card, .lang-card, .role-card { padding: 1rem; }
       .role-card { padding-left: 1.2rem; }
       .mini-icons { grid-template-columns: 1fr; }
     }
@@ -176,7 +174,7 @@
         <div class="panel hero-main">
           <div class="eyebrow">Open to remote opportunities</div>
           <h1>Animesh Pati Tripathi</h1>
-          <p class="headline">Quality Assurance Engineer | Manual &amp; Functional Testing | API Testing (Swagger) | Banking, Healthcare, HRMS &amp; Compliance SaaS</p>
+          <p class="headline">QA Engineer | 5+ Years in Manual, Functional &amp; Regression Testing | AI Agent Functional Testing | Enterprise SaaS &amp; Regulatory Compliance</p>
           <div class="contact-grid">
             <div class="contact-item">
               <span class="label">Location</span>
@@ -192,7 +190,7 @@
             </div>
             <div class="contact-item">
               <span class="label">Focus</span>
-              <div class="contact-value">Manual QA, defect lifecycle, API validation, Agile delivery</div>
+              <div class="contact-value">Manual QA, workflow testing, defect tracking and story-based API validation with Swagger</div>
             </div>
           </div>
         </div>
@@ -204,17 +202,12 @@
                 <span class="label">QA Checks</span>
                 <div style="display:flex;align-items:center;gap:0.55rem;color:var(--color-text);font-weight:700;">
                   <span style="width:10px;height:10px;border-radius:50%;background:var(--color-accent);display:inline-block;"></span>
-                  Validated workflows
+                  Search, permissions and workflows
                 </div>
               </div>
               <div style="background:linear-gradient(180deg, rgba(127,184,255,0.16), rgba(159,225,210,0.08));border:1px solid var(--color-line);border-radius:16px;padding:1rem;min-width:0;">
-                <span class="label">Test Coverage</span>
-                <div style="display:flex;align-items:center;gap:0.7rem;">
-                  <div style="flex:1;height:10px;background:rgba(255,255,255,0.09);border-radius:999px;overflow:hidden;">
-                    <div style="width:78%;height:100%;background:var(--color-primary);border-radius:999px;"></div>
-                  </div>
-                  <strong style="font-size:var(--text-sm);color:var(--color-text);">78%</strong>
-                </div>
+                <span class="label">AI Agent Functional Testing</span>
+                <strong style="font-size:var(--text-sm);color:var(--color-text);">Responses, evidence and approval steps</strong>
               </div>
               <div style="background:var(--color-surface-2);border:1px solid var(--color-line);border-radius:16px;padding:1rem;min-width:0;">
                 <span class="label">Manual Testing Flow</span>
@@ -234,27 +227,6 @@
               </div>
             </div>
           </div>
-          <div class="card summary-card">
-            <span class="label">Summary</span>
-            <p>QA Engineer with 4.9 years testing banking, healthcare, HRMS, and compliance SaaS platforms. Full STLC ownership — test design, functional/regression/exploratory/smoke execution, and defect life cycle management — across Agile sprints in outsourced, NDA-bound client environments. Strong analytical and problem-solving foundation; collaborates closely with developers on API validation using Swagger.</p>
-          </div>
-          <div class="card metrics">
-            <div class="metric">
-              <span class="label">Experience</span>
-              <strong>4.9 Years</strong>
-              Manual QA across banking, healthcare, HRMS, and compliance SaaS
-            </div>
-            <div class="metric">
-              <span class="label">Tools</span>
-              <strong>Jira · Swagger</strong>
-              Azure DevOps, STLC, Agile/Scrum
-            </div>
-            <div class="metric">
-              <span class="label">Strength</span>
-              <strong>Release Confidence</strong>
-              Requirement traceability, defect handling, retest, and closure
-            </div>
-          </div>
         </aside>
       </div>
     </section>
@@ -266,7 +238,8 @@
         <h2>Professional Summary</h2>
       </div>
       <div class="card section-card">
-        <p>QA Engineer with 4.9 years testing banking, healthcare, HRMS, and compliance SaaS platforms. Full STLC ownership — test design, functional/regression/exploratory/smoke execution, and defect life cycle management — across Agile sprints in outsourced, NDA-bound client environments. Strong analytical and problem-solving foundation; collaborates closely with developers on API validation using Swagger.</p>
+        <p>I’m a QA Engineer with 5+ years of manual software testing experience across regulatory compliance, banking, HRMS and healthcare. I turn Jira stories and acceptance criteria into test scenarios, run functional, regression, exploratory and smoke tests, and document reproducible defects.</p>
+        <p>In my current role, I test regulatory compliance software and AI-powered conversational workflows. I check AI Operator responses, record selection, evidence references and approval steps against requirements. For assigned API stories, I use Swagger to check documented responses and compare them with what the application displays when relevant.</p>
       </div>
     </section>
 
@@ -281,14 +254,11 @@
             <div class="role-meta">August 2024 – Present | Remote</div>
           </div>
           <ul>
-            <li>Maintained full SDLC/STLC traceability from requirement to release, as measured by consistent coverage across 15–20 Jira user stories per weekly sprint, by designing and executing test cases and test scenarios mapped through a requirements traceability matrix (RTM).</li>
-            <li>Reduced unresolved defect carryover by owning the full defect life cycle for 5–6 defects per sprint in Jira, from identification through triage, retest, and closure.</li>
-            <li>Validated API response contracts and multi-parameter filter logic — including combined conditions and null-value handling — against specification, in collaboration with developers.</li>
-            <li>Accelerated developer triage and defect resolution by applying analytical, problem-solving-driven root-cause isolation before reporting.</li>
-            <li>Sustained consistent staging-to-production release readiness every sprint cycle by executing functional, regression, and exploratory testing on a regulatory compliance SaaS platform.</li>
-            <li>Collaborated with developers on API testing using Swagger to supplement UI-only validation on data-output workflows.</li>
-            <li>Improved requirement clarity and cross-team alignment through active communication and collaboration in sprint planning, daily client standups, and backlog refinement.</li>
-            <li>Reduced release risk from environment instability by proactively flagging staging issues to engineering teams for prioritized resolution.</li>
+            <li>Review Jira stories and acceptance criteria, then design and run functional, regression and exploratory tests.</li>
+            <li>Test search, filters, permissions, organisation settings and workflow configuration across test environments.</li>
+            <li>Test AI Operator conversations using realistic prompts and follow-up questions. Verify selected records, evidence references, proposed actions, approval steps and missing-information handling against acceptance criteria.</li>
+            <li>Use Swagger to validate documented API responses for assigned stories and compare them with the application when relevant.</li>
+            <li>Reproduce application issues, capture evidence, log defects in Jira and retest fixes. Work with developers and product stakeholders to clarify requirements and report release testing results and blockers.</li>
           </ul>
         </article>
 
@@ -298,11 +268,10 @@
             <div class="role-meta">September 2021 – August 2024 | Remote</div>
           </div>
           <ul>
-            <li>Designed and executed STLC-aligned test plans, test cases, and test scenarios for an HRMS product spanning attendance, access control, and visitor management, supporting stability across multiple release cycles.</li>
-            <li>Maintained onboarding portal reliability for Canadian financial institution clients by performing functional and regression testing across high-volume, multi-project timelines.</li>
-            <li>Increased defect detection coverage by combining scripted regression testing with exploratory testing on a healthcare patient booking and clinic management platform.</li>
-            <li>Closed 15+ defects per sprint on average through direct collaboration and communication with a 10-member cross-functional development team across the defect life cycle.</li>
-            <li>Improved sprint planning accuracy and requirement clarity by contributing testing-effort estimates and analytical input during requirement discussions with stakeholders.</li>
+            <li>Designed test plans and test cases for Canadian banking onboarding, including current and savings account opening and related administrative workflows.</li>
+            <li>Ran functional and regression tests for HRMS workflows including employee onboarding, leave, payroll, attendance, access control and visitor management.</li>
+            <li>Ran exploratory and regression tests for healthcare patient booking and clinic management features.</li>
+            <li>Logged reproducible defects, worked with developers to investigate and retest fixes, and supported release validation. Participated in sprint planning and requirements discussions.</li>
           </ul>
         </article>
       </div>
@@ -317,9 +286,8 @@
           <h3>Skill Summary</h3>
           <div class="skill-line"><strong>Testing Types:</strong> Manual, Functional, Regression, Exploratory, Smoke</div>
           <div class="skill-line"><strong>Process:</strong> SDLC, STLC, Test Case Design, Agile/Scrum</div>
-          <div class="skill-line"><strong>Tools:</strong> Jira, Swagger, Azure Devops</div>
-          <div class="skill-line"><strong>Focus Areas:</strong> API Testing, UI Validation, Defect Tracking</div>
-          <div class="skill-line"><strong>Core Strengths:</strong> Analytical Thinking, Problem-Solving, Communication, Cross-Team Collaboration</div>
+          <div class="skill-line"><strong>Tools:</strong> Jira, Swagger, Azure DevOps</div>
+          <div class="skill-line"><strong>Focus Areas:</strong> AI Agent functional testing, workflow testing, defect tracking and story-based API validation</div>
         </div>
         <div class="card skill-card">
           <h3>QA Focus Areas</h3>
@@ -348,7 +316,7 @@
             <span class="chip">Azure DevOps</span>
             <span class="chip">Agile/Scrum</span>
             <span class="chip">Defect Life Cycle</span>
-            <span class="chip">RTM</span>
+            <span class="chip">AI Agent Functional Testing</span>
             <span class="chip">UI Validation</span>
           </div>
         </div>
