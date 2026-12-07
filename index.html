@@ -88,6 +88,12 @@
     }
     h1 { font-family: var(--font-display); font-size: var(--text-2xl); line-height: 1.02; letter-spacing: -0.02em; max-width: 10ch; }
     .headline { margin-top: 1rem; color: var(--color-text-muted); font-size: var(--text-lg); max-width: 40ch; }
+    .resume-download {
+      display: inline-block; margin-top: 1.25rem; padding: 0.65rem 1rem;
+      border: 1px solid var(--color-primary); border-radius: var(--radius-full);
+      color: var(--color-primary); font-size: var(--text-sm); font-weight: 700;
+    }
+    .resume-download:hover, .resume-download:focus-visible { background: rgba(127,184,255,0.12); }
     .contact-grid { margin-top: 1.5rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85rem; }
     .contact-item, .card { background: var(--color-surface); border: 1px solid var(--color-line); border-radius: 18px; }
     .contact-item { padding: 1rem 1rem; min-height: 92px; min-width: 0; overflow-wrap: anywhere; word-break: break-word; }
@@ -175,6 +181,7 @@
           <div class="eyebrow">Open to remote opportunities</div>
           <h1>Animesh Pati Tripathi</h1>
           <p class="headline">QA Engineer | 5+ Years in Manual, Functional &amp; Regression Testing | AI Agent Functional Testing | Enterprise SaaS &amp; Regulatory Compliance</p>
+          <a class="resume-download" href="animesh-tripathi-qa-resume.pdf" download>Download résumé (PDF)</a>
           <div class="contact-grid">
             <div class="contact-item">
               <span class="label">Location</span>
@@ -255,7 +262,7 @@
           </div>
           <ul>
             <li>Review Jira stories and acceptance criteria, then design and run functional, regression and exploratory tests.</li>
-            <li>Test search, filters, permissions, organisation settings and workflow configuration across test environments.</li>
+            <li>Test search, filters, role-based permissions, organisation settings and end-to-end workflows across test environments, including task dependencies.</li>
             <li>Test AI Operator conversations using realistic prompts and follow-up questions. Verify selected records, evidence references, proposed actions, approval steps and missing-information handling against acceptance criteria.</li>
             <li>Use Swagger to validate documented API responses for assigned stories and compare them with the application when relevant.</li>
             <li>Reproduce application issues, capture evidence, log defects in Jira and retest fixes. Work with developers and product stakeholders to clarify requirements and report release testing results and blockers.</li>
